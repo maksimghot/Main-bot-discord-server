@@ -3,7 +3,7 @@ CURRENCY_COINS = "Монеты"
 CURRENCY_DIAMONDS = "Звезды"
 
 # Токен бота
-BOT_TOKEN = 'YOU TOKEN'  # Замените на ваш токен 
+BOT_TOKEN = 'MTU4MDc2MzI5MDY5MzI3NTY2OA.Gw_Dal.fhhqbkT7vm8qgPy1rYLeXGk0KsMUXvDbtHmhEY'  # Замените на ваш токен 
 
 # Эмодзи для валют (если нужно)
 EMOJI_COINS = "💰"
